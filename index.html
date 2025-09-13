@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <style>
+
+        *{
+            box-sizing: border-box;
+        }
+        .mydiv{
+            border: 5px solid red;
+              width: 400px;
+            height: 200px;
+        }
+
+        .styledDiv{
+            background-color: black;
+            color: cyan;
+            border: 10px dashed #ffff00;
+            border-radius: 30px ;
+            width: 400px;
+            height: 200px;
+
+        }
+
+        .styledDiv:hover{
+            transition: 0.4s ease-in-out;
+            transform: scale(1.1);
+        }
+
+        .container{
+            margin: 50px 50px 5px 50px;
+            border: 5px solid black;
+            background-color: yellow;
+            padding: 10px auto;
+        }
+
+        .mydiv1{
+            text-align: center;
+            height: 50px;
+            margin: 20px;
+            border-bottom: 5px solid black;
+
+        }
+
+        .newcomment{
+            margin-left: 50px;
+            
+        }
+
+        .newcomment input{
+            padding: 10px 40px;
+            border: none;
+            background-color: rgb(207, 205, 205);
+            border-radius: 5px;
+        }
+         .newcomment button{
+            margin-top: 2px;
+            padding: 7px 40px;
+            background-color: gray;
+            color: azure;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        #result{
+            height: 150px;
+            width: 400px;
+            background-color: #ee7777;
+            margin: 20px;
+            color: black;
+            font-size: 20px;
+        }
+
+        #result2{
+            height: 150px;
+            width: 400px;
+            background-color: #ee7777;
+            margin: 20px;
+            color: black;
+            font-size: 20px;
+        }
+
+        #box{
+            width: 400px;
+            height: 100px;
+            background-color: black;
+            border:2px solid red;
+        }
+
+        .mydivf{
+            display: none;
+        }
+        button{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    
+    <form action="" id="form">
+
+        <label for="username">Uname</label>
+        <input type="text" name="uname" id="username">
+        <br>
+        <label for="email">Email</label>
+        <input type="text" name="email" id="email">
+        <br>
+        <select name="" id="city">
+            <option value="mumbai">Mumbai</option>
+            <option value="pune">Pune</option>
+            <option value="delhi">Delhi</option>
+        </select>
+        <br>
+       <input type="submit" value="submit" id="btn">
+    </form>
+
+    <h1>Classes in jquery</h1>
+<div class="mydiv" id="mydivid">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis, repellendus.</p>
+</div>
+<button  class="btn">addCLaass</button>
+<button  class="btn2">removeClass</button>
+<button  class="btn3">remove/add</button>
+
+<hr>
+
+<p class="Q">what is jq?</p>
+<button class="ans">ans</button>
+<p class="Q2">what is js?</p>
+<button class="ans2">ans</button>
+
+<hr>
+
+<h1>append and prepend</h1>
+
+<h3>My List</h3>
+
+<ol class="mylist">
+    <li>1</li>
+    <li>3</li>
+    <li>2</li>
+    <li>4</li>
+</ol>
+<button class="addontop">add on top</button>
+<button class="addonbottom">add on bottom</button>
+
+<hr>
+
+<h1>dynamic use of append and prepend</h1>
+
+<div class="container" >
+    <div class="mydiv1">this is 1st comment</div>
+    <div class="mydiv1">this is 2nd comment</div>
+</div>
+<div class="newcomment">
+    <input type="text" id="newcomment" placeholder="enter comment">
+    <button class="addontop">add on top</button>
+<button class="addonbottom">add on bottom</button>
+</div>
+<hr>
+
+<table bordercolor="red">
+    <caption>Register here</caption>
+    <tr>
+        <th>First name</th>
+        <td><input type="text" name="fname" id="fname"></td>
+    </tr>
+     <tr>
+        <th>Email</th>
+        <td><input type="email" name="email" id="email"></td>
+    </tr>
+
+    <tr>
+        <td>
+            <button id="btntext">submit</button>
+     </td>
+    </tr>
+</table>
+
+<div id="result">
+    
+</div>
+
+<hr>
+
+<!-- output of radio btn -->
+ <label for="gen">gender</label>
+<input type="radio" name="gen" value="male" id="male">
+<label for="male">Male</label>
+<input type="radio" name="gen" value="female" id="female">
+<label for="female">female</label>
+
+<button type="submit" id="submit">submit</button>
+
+<div id="genresult">
+
+</div>
+
+<hr>
+
+<!-- /* output of checkbox */ -->
+
+<label for="skills">Skills</label>
+<input type="checkbox" name="java" id="java" value="java">
+<label for="java">java</label>
+<input type="checkbox" name="js" id="js"value="js">
+<label for="js">js</label>
+<input type="checkbox" name="java" id="html" value="html">
+<label for="html">java</label>
+
+<button id="checkboxes">submit</button>
+
+<div id="result2">
+
+</div>
+
+<hr>
+
+<ul>
+    <li>Mumbai</li>
+    <li>Pune</li>
+    <li>Nashik</li>
+    <li>Delhi</li>
+    <li>Nagpur</li>
+</ul>
+
+
+<hr>
+
+<!-- show and hide -->
+
+<div id="box">
+    
+</div>
+<button id="show">Show</button>
+<button id="hide">Hide</button>
+<button id="toggle">Toggle</button>
+
+<hr>
+
+<!-- form -->
+
+<h2>Registration form</h2>
+
+<form action="" id="Myform">
+    <label for="uname">user name</label>
+    <input type="text" name="fname" id="uname">
+    <div class="errorDiv mydivf">
+        Error! username must be at least 5 char
+    </div>
+    <div class="successDiv mydivf">username stored succesfully!</div>
+    <br>
+    <button type="submit" >submit</button>
+</form>
+    <script>
+        $(document).ready(function(){
+            $('#username').focus(function(){
+                $(this).css("background-color","yellow")
+            });
+
+             $('#username').blur(function(){
+                $(this).css("background-color","")
+            });
+
+
+            $("#form").submit(function(){
+              var n=  $('#username').val();
+              var m = $('#email').val();
+              var s = $('#city').val();
+
+              alert(n+""+m+""+s);
+            })
+
+            $('.btn').click(function(){
+                $("#mydivid").addClass("styledDiv");
+            });
+
+             $('.btn2').click(function(){
+                $("#mydivid").removeClass("styledDiv");
+            })
+
+            $('.btn3').click(function(){
+                $("#mydivid").toggleClass("styledDiv");
+            })
+
+             $('.ans').click(function(){
+                $(".Q").text("JQueary is library of javascript");
+            })
+
+             $('.ans2').click(function(){
+                $(".Q2").html("JavaScript is <b>brain</b> of website");
+            })
+            
+            $('.addontop').click(function(){
+                let newcom= $('#newcomment').val();
+                if(newcom.trim()!=""){
+                    $('.container').prepend("<div class='mydiv1'>"+newcom+"</div>")
+                } else{
+                    alert("write a comment")
+                }
+                $('#newcomment').val("")
+            })
+
+            $('.addonbottom').click(function(){
+               let newcom= $('#newcomment').val();
+                if(newcom.trim()!=""){
+                    $('.container').append("<div class='mydiv1'>"+newcom+"</div>")
+                }else{
+                    alert("write a comment")
+                }
+                $('#newcomment').val("")
+            })
+
+            /* get text box value */
+
+            $('#btntext').click(function(){
+                let fn = $('#fname').val();
+                $('#fname').val("");
+                let em = $('#email').val()
+                $('#email').val("");
+
+                $('#result').html('First name is:'+fn+"<br> email is :"+em);
+            })
+
+            /* output of radio button*/
+
+            $("#submit").click(function(){
+               let output= $("input[type='radio']:checked");
+               if(output.length>0){
+                $('#genresult').text("Gender "+output.val());
+               } else{
+                $('#genresult').text('dont you have any gender');
+               }
+            })
+
+            /* output of checkbox */
+             $('#checkboxes').click(function(){
+                let output1= $('input[type="checkbox"]:checked');
+                if(output1.length>0){
+                    let finalresult= output1.length + " checked skills <br>";
+                    output1.each(function(){
+                        finalresult+=$(this).val()+'<br>'
+                    })
+
+                    $("#result2").html(finalresult)
+
+                }
+                else{
+                    $('#result2').text("skakdlajsdko;")
+                }
+             })
+
+
+             /* slideup slideDown*/
+
+             $("li").slideUp(3000)
+             $("li").slideDown(3000)
+
+
+             /*  show and hide*/
+
+             $('#show').click(function(){
+                $("#box").show()
+             })
+
+             $('#hide').click(function(){
+                $("#box").hide()
+             })
+
+             $('#toggle').click(function(){
+                $("#box").toggle()
+             })
+
+
+            /* forms */
+
+            $("#Myform").on("submit", function(event){
+                event.preventDefault();
+                const un = $("#uname").val().trim();
+                if(un.length<5){
+                    $('.errorDiv').show();
+                    $('.successDiv').hide();
+                }
+                else{
+                     $('.errorDiv').hide();
+                    $('.successDiv').show();
+                }
+            })
+        });
+    </script>
+</body>
+</html>
